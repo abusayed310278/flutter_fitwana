@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "860233697629",
+    "project_id": "fitwnataapp",
+    "storage_bucket": "fitwnataapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:860233697629:android:79b6ed06ea26dcdb1d80b4",
+        "android_client_info": {
+          "package_name": "com.fitwnata.fitness_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "860233697629-2lu7qf9lno699n9fj25rfs3487e953if.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fitwnata.fitness_app",
+            "certificate_hash": "e9c6f1b95ed6fee70a31b9679e4ec7141f9b1d5f"
+          }
+        },
+        {
+          "client_id": "860233697629-85hcu7kuvf159732avgigga3q7alppqf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fitwnata.fitness_app",
+            "certificate_hash": "fe4b749079aab1fed4b0d691b568388e20b0e87a"
+          }
+        },
+        {
+          "client_id": "860233697629-cvb2bg6l620hj1jr2h7gdf689k0kdvlm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJQFIq4lebNc5OyktOW3mCCMSKS4-mf9k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "860233697629-cvb2bg6l620hj1jr2h7gdf689k0kdvlm.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "860233697629-b0jd9kl0pjbar5gqlsavuk3caavtadhd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.fitwnata.fitness"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
